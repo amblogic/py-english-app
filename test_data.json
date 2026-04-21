@@ -1,0 +1,14 @@
+[
+  {"russian_word": "дом", "english_word": "house"},
+  {"russian_word": "кот", "english_word": "cat"},
+  {"russian_word": "собака", "english_word": "dog"},
+  {"russian_word": "книга", "english_word": "book"},
+  {"russian_word": "стол", "english_word": "table"},
+  {"russian_word": "стул", "english_word": "chair"},
+  {"russian_word": "окно", "english_word": "window"},
+  {"russian_word": "дверь", "english_word": "door"},
+  {"russian_word": "город", "english_word": "city"},
+  {"russian_word": "река", "english_word": "river"},
+  {"russian_word": "море", "english_word": "sea"},
+  {"russian_word": "небо", "english_word": "sky"}
+]
